@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.0.4
+
+### Changed
+- Compiled against Valheim `v1.0.32`
+
 ## v1.0.3
 
 ### Changed
